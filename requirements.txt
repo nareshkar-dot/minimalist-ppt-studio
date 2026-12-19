@@ -1,0 +1,9 @@
+google-genai
+python-pptx
+requests
+python-dotenv
+Pillow
+matplotlib
+streamlit
+pypdf
+pywin32

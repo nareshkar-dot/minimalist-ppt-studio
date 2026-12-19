@@ -1,0 +1,13 @@
+# Secrets (NEVER commit)
+.env
+
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.pyc
+
+# Generated presentations & run logs
+runs/
+output/
+*.pptx
+*.pdf
